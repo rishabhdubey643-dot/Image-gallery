@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>My Gallery</h1>
+        <p>Explore beautiful moments around the world.</p>
+    </header>
+
+    <!-- Category filters -->
+    <nav class="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="nature">Nature</button>
+        <button class="filter-btn" data-category="mountains">Mountains</button>
+        <button class="filter-btn" data-category="ocean">Ocean</button>
+        <button class="filter-btn" data-category="architecture">Architecture</button>
+    </nav>
+
+    <!-- Image gallery -->
+    <main class="gallery" id="gallery">
+        <!-- Images added through JavaScript -->
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="closeBtn">&times;</button>
+
+        <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+
+        <div class="lightbox-content">
+            <img src="" alt="Preview" id="lightboxImage">
+
+            <p class="image-counter" id="imageCounter">1 / 9</p>
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
